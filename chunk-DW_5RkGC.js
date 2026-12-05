@@ -1,0 +1,1 @@
+import{Cr as oD}from"./chunk-DPjO6YfQ.js";import{a as Fe}from"./chunk-BApFXs1a.js";var n=class e{transform(r){return Fe(r)}static ɵfac=function(a){return new(a||e)};static ɵpipe=oD({name:`studentName`,type:e,pure:!0})};export{n as t};
